@@ -1,0 +1,15 @@
+# Despliegue de la API en Render (https://render.com) como servicio web gratuito
+services:
+  - type: web
+    name: canela-store-api
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/salud
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: CORS_ORIGIN
+        value: "*"   # reemplazar por la URL del front-end en Vercel

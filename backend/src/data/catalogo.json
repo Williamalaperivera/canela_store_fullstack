@@ -1,0 +1,1002 @@
+{
+  "tienda": {
+    "nombre": "Más Canela Store",
+    "eslogan": "Moda para cada versión de ti",
+    "whatsapp": "573117166610",
+    "correo": "contacto@mascanelastore.com.co",
+    "moneda": "COP",
+    "precioDetal": 70000,
+    "precioMayor": 60000,
+    "minimoMayor": 6
+  },
+  "siluetas": [
+    {
+      "categoria": "dama",
+      "clave": "baggy",
+      "nombre": "Baggy Rígido",
+      "etiqueta": "DESTACADOS TENDENCIA",
+      "descripcion": "Denim 100% rígido con estructura clásica, horma noventera y tiro alto relajado.",
+      "guiaTallas": "images/guia_tallas/guia-tallas-baggy-rigido-dama.webp"
+    },
+    {
+      "categoria": "dama",
+      "clave": "palazzo",
+      "nombre": "Palazzo Licrado",
+      "etiqueta": "SILUETA EXCLUSIVA",
+      "descripcion": "Tiro alto anatómico, pierna ancha y denim licrado de máxima comodidad.",
+      "guiaTallas": "images/guia_tallas/guia-tallas-palazzo-licrado-dama.webp"
+    },
+    {
+      "categoria": "dama",
+      "clave": "carpintero",
+      "nombre": "Baggy Carpintero Rígido",
+      "etiqueta": "NUEVA COLECCIÓN",
+      "descripcion": "Baggy en denim rígido con correa de carpintero y tiro alto relajado.",
+      "guiaTallas": "images/guia_tallas/guia-tallas-baggy-carpintero-dama.webp"
+    },
+    {
+      "categoria": "dama",
+      "clave": "ochentero",
+      "nombre": "Ochentero Clásico",
+      "etiqueta": "NUEVA COLECCIÓN",
+      "descripcion": "Silueta ajustada de tiro alto con estilo ochentero que realza tu figura.",
+      "guiaTallas": "images/guia_tallas/guia-tallas-ochentero-dama.webp"
+    },
+    {
+      "categoria": "dama",
+      "clave": "botones",
+      "nombre": "Clásico 4 Botones",
+      "etiqueta": "NUEVA COLECCIÓN",
+      "descripcion": "Tiro alto con pretina de 4 botones y ajuste ceñido que estiliza la cintura.",
+      "guiaTallas": "images/guia_tallas/guia-tallas-4-botones-dama.webp"
+    },
+    {
+      "categoria": "caballero",
+      "clave": "skinny",
+      "nombre": "Skinny Licrado",
+      "etiqueta": "DESTACADOS TENDENCIA",
+      "descripcion": "Ajuste skinny en denim licrado con máxima libertad de movimiento y horma moderna.",
+      "guiaTallas": "images/guia_tallas/guia-tallas-skinny-hombre.webp"
+    },
+    {
+      "categoria": "caballero",
+      "clave": "baggy",
+      "nombre": "Baggy Rígido",
+      "etiqueta": "ESTILO URBANO",
+      "descripcion": "Denim 100% rígido de pierna amplia con actitud streetwear y caída holgada.",
+      "guiaTallas": "images/guia_tallas/guia-tallas-baggy-rigido-hombre.webp"
+    },
+    {
+      "categoria": "caballero",
+      "clave": "bermuda",
+      "nombre": "Bermuda Rígida",
+      "etiqueta": "TEMPORADA",
+      "descripcion": "Bermudas en tela rígida con lavados y acabados desgastados para clima cálido.",
+      "guiaTallas": "images/guia_tallas/guia-tallas-bermuda-rigida-hombre.webp"
+    }
+  ],
+  "productos": [
+    {
+      "id": "prod-dama-z01",
+      "referencia": "Z01",
+      "titulo": "Jean Palazzo Licrado - Ref. Z01",
+      "categoria": "dama",
+      "silueta": "palazzo",
+      "nombreSilueta": "Palazzo Licrado",
+      "precio": 70000,
+      "descripcion": "Silueta palazzo de pierna ancha en denim licrado con caída espectacular y pretina alta anatómica. Combina elegancia y comodidad para tu día a día.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/palazo_licrado_dama/referencia-Z01/ref_z01.webp",
+        "ambosLados": "images/jeans_dama/palazo_licrado_dama/referencia-Z01/ref_z01_ambas_caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z02",
+      "referencia": "Z02",
+      "titulo": "Jean Palazzo Licrado - Ref. Z02",
+      "categoria": "dama",
+      "silueta": "palazzo",
+      "nombreSilueta": "Palazzo Licrado",
+      "precio": 70000,
+      "descripcion": "Corte palazzo amplio con pretina alta estilizadora en tela licrada suave y de máxima flexibilidad. Horma perfecta que realza tu figura.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/palazo_licrado_dama/referencia-Z02/ref-Z02.webp",
+        "ambosLados": "images/jeans_dama/palazo_licrado_dama/referencia-Z02/ref-Z02-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z03",
+      "referencia": "Z03",
+      "titulo": "Jean Palazzo Licrado - Ref. Z03",
+      "categoria": "dama",
+      "silueta": "palazzo",
+      "nombreSilueta": "Palazzo Licrado",
+      "precio": 70000,
+      "descripcion": "Denim licrado de caída sofisticada en diseño palazzo. Acabados premium, costuras reforzadas y ajuste cómodo para toda ocasión.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/palazo_licrado_dama/referencia-Z03/ref-ZO3.webp",
+        "ambosLados": "images/jeans_dama/palazo_licrado_dama/referencia-Z03/ref-ZO3-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z04",
+      "referencia": "Z04",
+      "titulo": "Jean Palazzo Licrado - Ref. Z04",
+      "categoria": "dama",
+      "silueta": "palazzo",
+      "nombreSilueta": "Palazzo Licrado",
+      "precio": 70000,
+      "descripcion": "Palazzo contemporáneo tiro alto que alarga visualmente tus piernas. Confeccionado en denim elástico de alta recuperación.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/palazo_licrado_dama/referencia-Z04/ref-Z04.webp",
+        "ambosLados": "images/jeans_dama/palazo_licrado_dama/referencia-Z04/ref-Z04-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z05",
+      "referencia": "Z05",
+      "titulo": "Jean Palazzo Licrado - Ref. Z05",
+      "categoria": "dama",
+      "silueta": "palazzo",
+      "nombreSilueta": "Palazzo Licrado",
+      "precio": 70000,
+      "descripcion": "Diseño palazzo versátil y favorecedor con pretina anatómica. Denim con porcentaje de elongación ideal para moverte con total libertad.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/palazo_licrado_dama/referencia-Z05/ref-Z05.webp",
+        "ambosLados": "images/jeans_dama/palazo_licrado_dama/referencia-Z05/ref-Z05-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z06",
+      "referencia": "Z06",
+      "titulo": "Jean Palazzo Licrado - Ref. Z06",
+      "categoria": "dama",
+      "silueta": "palazzo",
+      "nombreSilueta": "Palazzo Licrado",
+      "precio": 70000,
+      "descripcion": "Corte amplio y fluido en denim licrado con detalles de confección refinados. Ideal para looks casuales y elegantes de impacto.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/palazo_licrado_dama/referencia-Z06/ref-Z06.webp",
+        "ambosLados": "images/jeans_dama/palazo_licrado_dama/referencia-Z06/ref-Z06-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z07",
+      "referencia": "Z07",
+      "titulo": "Jean Palazzo Licrado - Ref. Z07",
+      "categoria": "dama",
+      "silueta": "palazzo",
+      "nombreSilueta": "Palazzo Licrado",
+      "precio": 70000,
+      "descripcion": "Palazzo de tiro alto con ajuste preciso en cintura y caída amplia que estiliza cualquier silueta. Suavidad y flexibilidad todo el día.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/palazo_licrado_dama/referencia-Z07/ref-Z07.webp",
+        "ambosLados": "images/jeans_dama/palazo_licrado_dama/referencia-Z07/ref-Z07-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z08",
+      "referencia": "Z08",
+      "titulo": "Jean Baggy Rígido - Ref. Z08",
+      "categoria": "dama",
+      "silueta": "baggy",
+      "nombreSilueta": "Baggy Rígido",
+      "precio": 70000,
+      "descripcion": "Silueta baggy relajada en denim 100% rígido de máxima calidad y durabilidad. Estilo noventero auténtico y moderno con gran estructura.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/baggy_rigido_dama/ref-Z08/ref-Z08.webp",
+        "ambosLados": "images/jeans_dama/baggy_rigido_dama/ref-Z08/ref-Z08-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z09",
+      "referencia": "Z09",
+      "titulo": "Jean Baggy Rígido - Ref. Z09",
+      "categoria": "dama",
+      "silueta": "baggy",
+      "nombreSilueta": "Baggy Rígido",
+      "precio": 70000,
+      "descripcion": "Corte baggy urbano con caída estructurada y tiro alto. Confeccionado en denim rígido resistente con horma impecable.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/baggy_rigido_dama/ref-Z09/ref-Z09.webp",
+        "ambosLados": "images/jeans_dama/baggy_rigido_dama/ref-Z09/ref-Z09-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z10",
+      "referencia": "Z10",
+      "titulo": "Jean Baggy Rígido - Ref. Z10",
+      "categoria": "dama",
+      "silueta": "baggy",
+      "nombreSilueta": "Baggy Rígido",
+      "precio": 70000,
+      "descripcion": "Jean baggy con carácter y actitud. Denim rígido que no se deforma, diseño juvenil con bota amplia y ajuste cómodo en cintura.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/baggy_rigido_dama/ref-Z10/ref-Z10.webp",
+        "ambosLados": "images/jeans_dama/baggy_rigido_dama/ref-Z10/ref-Z10-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z11",
+      "referencia": "Z11",
+      "titulo": "Jean Baggy Rígido - Ref. Z11",
+      "categoria": "dama",
+      "silueta": "baggy",
+      "nombreSilueta": "Baggy Rígido",
+      "precio": 70000,
+      "descripcion": "Estilo baggy streetwear en tela rígida de textura firme y acabado premium. Diseñado para un look relajado sin perder el toque chic.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/baggy_rigido_dama/ref-Z11/ref-Z11.webp",
+        "ambosLados": "images/jeans_dama/baggy_rigido_dama/ref-Z11/ref-Z11-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z12",
+      "referencia": "Z12",
+      "titulo": "Jean Baggy Rígido - Ref. Z12",
+      "categoria": "dama",
+      "silueta": "baggy",
+      "nombreSilueta": "Baggy Rígido",
+      "precio": 70000,
+      "descripcion": "Baggy clásico en denim estructurado que resalta tu cintura con pierna holgada. Versátil para combinar con tenis, botas o tacones.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/baggy_rigido_dama/ref-Z12/ref-Z12.webp",
+        "ambosLados": "images/jeans_dama/baggy_rigido_dama/ref-Z12/ref-Z12-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z13",
+      "referencia": "Z13",
+      "titulo": "Jean Baggy Rígido - Ref. Z13",
+      "categoria": "dama",
+      "silueta": "baggy",
+      "nombreSilueta": "Baggy Rígido",
+      "precio": 70000,
+      "descripcion": "Silueta baggy de máxima tendencia en denim rígido con acabados de alta costura. Horma cómoda que mantiene su forma en todo momento.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/baggy_rigido_dama/ref-Z13/ref-Z13.webp",
+        "ambosLados": "images/jeans_dama/baggy_rigido_dama/ref-Z13/ref-Z13-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z14",
+      "referencia": "Z14",
+      "titulo": "Jean Baggy Carpintero Rígido - Ref. Z14",
+      "categoria": "dama",
+      "silueta": "carpintero",
+      "nombreSilueta": "Baggy Carpintero Rígido",
+      "precio": 70000,
+      "descripcion": "Baggy carpintero en denim rígido tono café con lavado desgastado. Correa lateral tipo carpintero y tiro alto relajado.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/baggy_carpintero_rigido_dama/ref-Z14/ref-Z14.webp",
+        "ambosLados": "images/jeans_dama/baggy_carpintero_rigido_dama/ref-Z14/ref-Z14-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z15",
+      "referencia": "Z15",
+      "titulo": "Jean Baggy Carpintero Rígido - Ref. Z15",
+      "categoria": "dama",
+      "silueta": "carpintero",
+      "nombreSilueta": "Baggy Carpintero Rígido",
+      "precio": 70000,
+      "descripcion": "Baggy carpintero en denim rígido azul medio desgastado, con correa adicional en el bolsillo trasero y pierna amplia.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/baggy_carpintero_rigido_dama/ref-Z15/ref-Z15.webp",
+        "ambosLados": "images/jeans_dama/baggy_carpintero_rigido_dama/ref-Z15/ref-Z15-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z16",
+      "referencia": "Z16",
+      "titulo": "Jean Baggy Carpintero Rígido - Ref. Z16",
+      "categoria": "dama",
+      "silueta": "carpintero",
+      "nombreSilueta": "Baggy Carpintero Rígido",
+      "precio": 70000,
+      "descripcion": "Baggy carpintero en denim rígido negro con lavado desgastado. Correa lateral, tiro alto y caída holgada.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/baggy_carpintero_rigido_dama/ref-Z16/ref-Z16.webp",
+        "ambosLados": "images/jeans_dama/baggy_carpintero_rigido_dama/ref-Z16/ref-Z16-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z17",
+      "referencia": "Z17",
+      "titulo": "Jean Baggy Carpintero Rígido - Ref. Z17",
+      "categoria": "dama",
+      "silueta": "carpintero",
+      "nombreSilueta": "Baggy Carpintero Rígido",
+      "precio": 70000,
+      "descripcion": "Baggy carpintero en denim rígido azul claro intenso. Estilo urbano con correa lateral y pierna amplia.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/baggy_carpintero_rigido_dama/ref-Z17/ref-Z17.webp",
+        "ambosLados": "images/jeans_dama/baggy_carpintero_rigido_dama/ref-Z17/ref-Z17-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z18",
+      "referencia": "Z18",
+      "titulo": "Jean Baggy Carpintero Rígido - Ref. Z18",
+      "categoria": "dama",
+      "silueta": "carpintero",
+      "nombreSilueta": "Baggy Carpintero Rígido",
+      "precio": 70000,
+      "descripcion": "Baggy carpintero en denim rígido azul medio con detalles desgastados. Correa lateral y tiro alto relajado.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/baggy_carpintero_rigido_dama/ref-Z18/ref-Z18.webp",
+        "ambosLados": "images/jeans_dama/baggy_carpintero_rigido_dama/ref-Z18/ref-Z18-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z19",
+      "referencia": "Z19 Claro",
+      "titulo": "Jean Baggy Carpintero Rígido - Ref. Z19 Claro",
+      "categoria": "dama",
+      "silueta": "carpintero",
+      "nombreSilueta": "Baggy Carpintero Rígido",
+      "precio": 70000,
+      "descripcion": "Baggy carpintero en denim rígido gris claro con detalles desgastados. Correa lateral y caída amplia.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/baggy_carpintero_rigido_dama/ref-Z19/ref-Z19.webp",
+        "ambosLados": "images/jeans_dama/baggy_carpintero_rigido_dama/ref-Z19/ref-Z19-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z24",
+      "referencia": "Z19 Oscuro",
+      "titulo": "Jean Baggy Carpintero Rígido - Ref. Z19 Oscuro",
+      "categoria": "dama",
+      "silueta": "carpintero",
+      "nombreSilueta": "Baggy Carpintero Rígido",
+      "precio": 70000,
+      "descripcion": "Baggy carpintero en denim rígido gris oscuro con lavado degradado. Correa lateral, tiro alto y pierna holgada.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/baggy_carpintero_rigido_dama/ref-Z19/ref-Z19-oscuro.webp",
+        "ambosLados": "images/jeans_dama/baggy_carpintero_rigido_dama/ref-Z19/ref-Z19-oscuro-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z20",
+      "referencia": "Z20",
+      "titulo": "Jean Ochentero Clásico - Ref. Z20",
+      "categoria": "dama",
+      "silueta": "ochentero",
+      "nombreSilueta": "Ochentero Clásico",
+      "precio": 70000,
+      "descripcion": "Jean ochentero clásico azul oscuro de tiro alto y bota ajustada. Horma que realza tu figura con estilo atemporal.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/ochentero_clasico_dama/ref-Z20/ref-Z20.webp",
+        "ambosLados": "images/jeans_dama/ochentero_clasico_dama/ref-Z20/ref-Z20-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z21",
+      "referencia": "Z21",
+      "titulo": "Jean Ochentero Clásico - Ref. Z21",
+      "categoria": "dama",
+      "silueta": "ochentero",
+      "nombreSilueta": "Ochentero Clásico",
+      "precio": 70000,
+      "descripcion": "Jean ochentero clásico azul medio de tiro alto y bota ajustada. Básico versátil para el día a día.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/ochentero_clasico_dama/ref-Z21/ref-Z21.webp",
+        "ambosLados": "images/jeans_dama/ochentero_clasico_dama/ref-Z21/ref-Z21-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z22",
+      "referencia": "Z22",
+      "titulo": "Jean Clásico 4 Botones - Ref. Z22",
+      "categoria": "dama",
+      "silueta": "botones",
+      "nombreSilueta": "Clásico 4 Botones",
+      "precio": 70000,
+      "descripcion": "Jean clásico azul oscuro con pretina alta de 4 botones y ajuste ceñido que estiliza la cintura.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/clasico_4_botones_dama/ref-Z22/ref-Z22.webp",
+        "ambosLados": "images/jeans_dama/clasico_4_botones_dama/ref-Z22/ref-Z22-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-dama-z23",
+      "referencia": "Z23",
+      "titulo": "Jean Clásico 4 Botones - Ref. Z23",
+      "categoria": "dama",
+      "silueta": "botones",
+      "nombreSilueta": "Clásico 4 Botones",
+      "precio": 70000,
+      "descripcion": "Jean clásico color medio claro en tela licrada, con pretina alta de 4 botones y ajuste ceñido.",
+      "imagenes": {
+        "frontal": "images/jeans_dama/clasico_4_botones_dama/ref-Z23/ref-Z23.webp",
+        "ambosLados": "images/jeans_dama/clasico_4_botones_dama/ref-Z23/ref-Z23-ambas-caras.webp"
+      },
+      "tallas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g01",
+      "referencia": "G01",
+      "titulo": "Jean Skinny Licrado - Ref. G01",
+      "categoria": "caballero",
+      "silueta": "skinny",
+      "nombreSilueta": "Skinny Licrado",
+      "precio": 70000,
+      "descripcion": "Skinny negro en denim licrado con ajuste moderno y gran elasticidad. El básico infaltable para cualquier ocasión.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/skinny_licrado_hombre/ref-G01/ref-G01.webp",
+        "ambosLados": "images/jeans_hombre/skinny_licrado_hombre/ref-G01/ref-G01-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g02",
+      "referencia": "G02",
+      "titulo": "Jean Skinny Licrado - Ref. G02",
+      "categoria": "caballero",
+      "silueta": "skinny",
+      "nombreSilueta": "Skinny Licrado",
+      "precio": 70000,
+      "descripcion": "Skinny negro intenso en denim licrado, horma ceñida y cómoda que acompaña cada movimiento.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/skinny_licrado_hombre/ref-G02/ref-G02.webp",
+        "ambosLados": "images/jeans_hombre/skinny_licrado_hombre/ref-G02/ref-G02-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g03",
+      "referencia": "G03",
+      "titulo": "Jean Skinny Licrado - Ref. G03",
+      "categoria": "caballero",
+      "silueta": "skinny",
+      "nombreSilueta": "Skinny Licrado",
+      "precio": 70000,
+      "descripcion": "Skinny azul medio en denim licrado con desgastes sutiles. Estilo casual y ajuste preciso.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/skinny_licrado_hombre/ref-G03/ref-G03.webp",
+        "ambosLados": "images/jeans_hombre/skinny_licrado_hombre/ref-G03/ref-G03-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g04",
+      "referencia": "G04",
+      "titulo": "Jean Skinny Licrado - Ref. G04",
+      "categoria": "caballero",
+      "silueta": "skinny",
+      "nombreSilueta": "Skinny Licrado",
+      "precio": 70000,
+      "descripcion": "Skinny gris carbón en denim licrado con lavado suave. Versátil para looks casuales y urbanos.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/skinny_licrado_hombre/ref-G04/ref-G04.webp",
+        "ambosLados": "images/jeans_hombre/skinny_licrado_hombre/ref-G04/ref-G04-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g05",
+      "referencia": "G05",
+      "titulo": "Jean Skinny Licrado - Ref. G05",
+      "categoria": "caballero",
+      "silueta": "skinny",
+      "nombreSilueta": "Skinny Licrado",
+      "precio": 70000,
+      "descripcion": "Skinny azul oscuro en denim licrado con lavado clásico. Ajuste cómodo y elegante.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/skinny_licrado_hombre/ref-G05/ref-G05.webp",
+        "ambosLados": "images/jeans_hombre/skinny_licrado_hombre/ref-G05/ref-G05-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g06",
+      "referencia": "G06",
+      "titulo": "Jean Skinny Licrado - Ref. G06",
+      "categoria": "caballero",
+      "silueta": "skinny",
+      "nombreSilueta": "Skinny Licrado",
+      "precio": 70000,
+      "descripcion": "Skinny gris medio en denim licrado con lavado degradado y horma moderna.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/skinny_licrado_hombre/ref-G06/ref-G06.webp",
+        "ambosLados": "images/jeans_hombre/skinny_licrado_hombre/ref-G06/ref-G06-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g13",
+      "referencia": "G13",
+      "titulo": "Jean Skinny Licrado - Ref. G13",
+      "categoria": "caballero",
+      "silueta": "skinny",
+      "nombreSilueta": "Skinny Licrado",
+      "precio": 70000,
+      "descripcion": "Skinny azul medio en denim licrado con rotos sutiles. Estilo juvenil con ajuste cómodo.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/skinny_licrado_hombre/ref-G13/ref-G13.webp",
+        "ambosLados": "images/jeans_hombre/skinny_licrado_hombre/ref-G13/ref-G13-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g14",
+      "referencia": "G14",
+      "titulo": "Jean Skinny Licrado - Ref. G14",
+      "categoria": "caballero",
+      "silueta": "skinny",
+      "nombreSilueta": "Skinny Licrado",
+      "precio": 70000,
+      "descripcion": "Skinny azul medio en denim licrado con rotos y desgastes. Look casual con actitud.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/skinny_licrado_hombre/ref-G14/ref-G14.webp",
+        "ambosLados": "images/jeans_hombre/skinny_licrado_hombre/ref-G14/ref-G14-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g07",
+      "referencia": "G07",
+      "titulo": "Jean Baggy Rígido - Ref. G07",
+      "categoria": "caballero",
+      "silueta": "baggy",
+      "nombreSilueta": "Baggy Rígido",
+      "precio": 70000,
+      "descripcion": "Baggy negro en denim 100% rígido de pierna amplia. Estilo streetwear con estructura firme.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/baggy_rigido_hombre/ref-G07/ref-G07.webp",
+        "ambosLados": "images/jeans_hombre/baggy_rigido_hombre/ref-G07/ref-G07-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g08",
+      "referencia": "G08",
+      "titulo": "Jean Baggy Rígido - Ref. G08",
+      "categoria": "caballero",
+      "silueta": "baggy",
+      "nombreSilueta": "Baggy Rígido",
+      "precio": 70000,
+      "descripcion": "Baggy gris en denim rígido con lavado degradado y caída holgada de estilo urbano.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/baggy_rigido_hombre/ref-G08/ref-G08.webp",
+        "ambosLados": "images/jeans_hombre/baggy_rigido_hombre/ref-G08/ref-G08-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g09",
+      "referencia": "G09",
+      "titulo": "Jean Baggy Rígido - Ref. G09",
+      "categoria": "caballero",
+      "silueta": "baggy",
+      "nombreSilueta": "Baggy Rígido",
+      "precio": 70000,
+      "descripcion": "Baggy azul medio en denim rígido con lavado clásico y pierna amplia.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/baggy_rigido_hombre/ref-G09/ref-G09.webp",
+        "ambosLados": "images/jeans_hombre/baggy_rigido_hombre/ref-G09/ref-G09-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g10",
+      "referencia": "G10",
+      "titulo": "Jean Baggy Rígido - Ref. G10",
+      "categoria": "caballero",
+      "silueta": "baggy",
+      "nombreSilueta": "Baggy Rígido",
+      "precio": 70000,
+      "descripcion": "Baggy negro desgastado en denim rígido con costuras en contraste y caída holgada.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/baggy_rigido_hombre/ref-G10/ref-G10.webp",
+        "ambosLados": "images/jeans_hombre/baggy_rigido_hombre/ref-G10/ref-G10-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g11",
+      "referencia": "G11",
+      "titulo": "Jean Baggy Rígido - Ref. G11",
+      "categoria": "caballero",
+      "silueta": "baggy",
+      "nombreSilueta": "Baggy Rígido",
+      "precio": 70000,
+      "descripcion": "Baggy azul claro en denim rígido con lavado vintage y silueta relajada.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/baggy_rigido_hombre/ref-G11/ref-G11.webp",
+        "ambosLados": "images/jeans_hombre/baggy_rigido_hombre/ref-G11/ref-G11-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g12",
+      "referencia": "G12",
+      "titulo": "Jean Baggy Rígido - Ref. G12",
+      "categoria": "caballero",
+      "silueta": "baggy",
+      "nombreSilueta": "Baggy Rígido",
+      "precio": 70000,
+      "descripcion": "Baggy café desgastado en denim rígido de pierna amplia. Toque vintage con mucha actitud.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/baggy_rigido_hombre/ref-G12/ref-G12.webp",
+        "ambosLados": "images/jeans_hombre/baggy_rigido_hombre/ref-G12/ref-G12-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g15",
+      "referencia": "G15",
+      "titulo": "Bermuda Rígida - Ref. G15",
+      "categoria": "caballero",
+      "silueta": "bermuda",
+      "nombreSilueta": "Bermuda Rígida",
+      "precio": 70000,
+      "descripcion": "Bermuda en tela rígida azul medio con rotos. Fresca y cómoda para clima cálido.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/bermuda_rigida_hombre/ref-G15/ref-G15.webp",
+        "ambosLados": "images/jeans_hombre/bermuda_rigida_hombre/ref-G15/ref-G15-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g16",
+      "referencia": "G16",
+      "titulo": "Bermuda Rígida - Ref. G16",
+      "categoria": "caballero",
+      "silueta": "bermuda",
+      "nombreSilueta": "Bermuda Rígida",
+      "precio": 70000,
+      "descripcion": "Bermuda en tela rígida azul claro con detalles deshilachados en las piernas.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/bermuda_rigida_hombre/ref-G16/ref-G16.webp",
+        "ambosLados": "images/jeans_hombre/bermuda_rigida_hombre/ref-G16/ref-G16-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g17",
+      "referencia": "G17",
+      "titulo": "Bermuda Rígida - Ref. G17",
+      "categoria": "caballero",
+      "silueta": "bermuda",
+      "nombreSilueta": "Bermuda Rígida",
+      "precio": 70000,
+      "descripcion": "Bermuda en tela rígida gris con parches deshilachados en contraste. Estilo urbano.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/bermuda_rigida_hombre/ref-G17/ref-G17.webp",
+        "ambosLados": "images/jeans_hombre/bermuda_rigida_hombre/ref-G17/ref-G17-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "destacado": true
+    },
+    {
+      "id": "prod-caballero-g18",
+      "referencia": "G18",
+      "titulo": "Bermuda Rígida - Ref. G18",
+      "categoria": "caballero",
+      "silueta": "bermuda",
+      "nombreSilueta": "Bermuda Rígida",
+      "precio": 70000,
+      "descripcion": "Bermuda en tela rígida gris con rotos y parches. Fresca, cómoda y con actitud.",
+      "imagenes": {
+        "frontal": "images/jeans_hombre/bermuda_rigida_hombre/ref-G18/ref-G18.webp",
+        "ambosLados": "images/jeans_hombre/bermuda_rigida_hombre/ref-G18/ref-G18-ambas-caras.webp"
+      },
+      "tallas": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "destacado": true
+    }
+  ]
+}
